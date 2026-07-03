@@ -1,7 +1,7 @@
 ---
 title: 最新白嫖台湾家宽IP
 date: 2026-07-03 04:20:00
-updated: 2026-07-03 04:20:00
+updated: 2026-07-03 04:25:00
 password: xczs66
 categories:
   - 白嫖
@@ -17,7 +17,7 @@ tags:
 
 ![双ISP极度纯净家宽](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBKGpHLISzvVijz2a2Yn_55BVhUE-vAALEC2sbffNBRlK9SZPjXFgOAQADAgADeQADPAQ.png)
 
-双 ISP 极度纯净家宽。
+双 ISP 极度纯净家宽。默认只有 100G 流量，但是大概率也够用。
 
 # 2. 注册账号
 
