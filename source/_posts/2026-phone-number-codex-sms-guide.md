@@ -1,7 +1,7 @@
 ---
 title: 一篇讲全手机号与codex等ai接码验证 含申请教程与解决方案
 date: 2026-07-03 05:00:00
-updated: 2026-07-03 05:00:00
+updated: 2026-07-03 05:10:00
 categories:
   - 白嫖
   - 教程
@@ -50,12 +50,12 @@ tags:
 
 不过别急，早就开发出解决办法了，这也是为什么我说准备个安卓备用机。跟着步骤一点点来：
 
-- 安装元萝卜：[发行作品 · Katana 官方 / SPatch 更新](https://meta.metaapp.net/)
-- 在元萝卜内安装特定版本的 giffgaff：[giffgaff 19.12.0 (nodpi) (Android 7.0+) APK](https://giffgaff.com/)
+- 安装元萝卜：[Katana-Official/SPatch-Update releases](https://github.com/Katana-Official/SPatch-Update/releases)
+- 在元萝卜内安装特定版本的 giffgaff：[giffgaff 19.12.0 (nodpi) (Android 7.0+) APK - APKMirror](https://www.apkmirror.com/apk/giffgaff-limited/giffgaff/giffgaff-19-12-0-release/)
 - 在元萝卜内安装 HookEuicc 进行伪装：[Unicorn369/HookEuicc — 伪装支持 eSIM，获取 eSIM 激活码](https://github.com/Unicorn369/HookEuicc)。记得打开最上面的条目。
-- 在元萝卜安装一个浏览器（注册 giffgaff 时需要跳转浏览器），比如 Via 等轻量化浏览器：[Via 浏览器](https://viayoo.com/)
+- 在元萝卜安装一个浏览器（注册 giffgaff 时需要跳转浏览器），比如 Via 等轻量化浏览器：[Via 浏览器 APK 直链](https://res.viayoo.com/v1/via-release-cn.apk)
 
-按流程进行申请。选择计划的时候划到最下面，选择"我不需要计划"。地址就用英国地址生成器：[英国地址生成器](https://www.fakeaddressgenerator.com/)
+按流程进行申请。选择计划的时候划到最下面，选择"我不需要计划"。地址就用英国地址生成器：[英国地址生成器](https://www.fakeaddressgenerator.com/World/uk_address_generator)
 
 最后点击安装 eSIM。由于是伪装出来的，所以不会真的安装，而是会弹出一段安装信息。复制这段信息或者点击下面的选项随便发送到什么软件里就能看见完整信息了，再手动导入即可。
 
