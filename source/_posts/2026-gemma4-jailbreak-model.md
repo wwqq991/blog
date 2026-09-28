@@ -21,7 +21,7 @@ tags:
 
 Windows 链接：<https://ollama.com/download/windows>
 
-![Ollama 下载页面](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM5agABMrFav-_ZY86nIokXXOm9kYjEAALfC2sbfdcJREQHdAUkLkaTAQADAgADeQADOwQ.png)
+![Ollama 下载页面](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM5agABMrFav-_ZY86nIokXXOm9kYjEAALfC2sbfdcJREQHdAUkLkaTAQADAgADeQADOwQ.png)
 
 页面大概就是这样，点击下载或者用命令下载都行。
 
@@ -33,7 +33,7 @@ Windows 链接：<https://ollama.com/download/windows>
 
 会自动识别你的显卡和系统配置，然后给出检测结果。
 
-![Can I Run AI 检测结果](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM6agABNIw7CyfCsFCVjpkBIK4wYZhzAALgC2sbfdcJRAN4WYdyIrXRAQADAgADeQADOwQ.png)
+![Can I Run AI 检测结果](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM6agABNIw7CyfCsFCVjpkBIK4wYZhzAALgC2sbfdcJRAN4WYdyIrXRAQADAgADeQADOwQ.png)
 
 我就直接用 e4b 了。
 
@@ -45,11 +45,11 @@ Windows 链接：<https://ollama.com/download/windows>
 
 我选了这个，显卡实在是太烂，各位按需选择即可。
 
-![Hugging Face 模型选择](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM7agABNUCN0VyQKKTNd0qW7bSQl_WqAALhC2sbfdcJRG0oAAE4qeEeyQEAAwIAA3cAAzsE.png)
+![Hugging Face 模型选择](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM7agABNUCN0VyQKKTNd0qW7bSQl_WqAALhC2sbfdcJRG0oAAE4qeEeyQEAAwIAA3cAAzsE.png)
 
 点击使用此模型，选择 ollama，就能看见安装命令了。
 
-![Ollama 安装命令](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM8agABNZI67j_aa-cFI1SMdVx51G5uAALiC2sbfdcJRDXCgklKuzGyAQADAgADeQADOwQ.png)
+![Ollama 安装命令](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM8agABNZI67j_aa-cFI1SMdVx51G5uAALiC2sbfdcJRDXCgklKuzGyAQADAgADeQADOwQ.png)
 
 不过你先别急，还有一步要准备。
 
@@ -61,7 +61,7 @@ Windows 链接：<https://ollama.com/download/windows>
 
 依旧是 Windows 链接，不过其他系统也都支持。
 
-![Git 下载页面](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM9agABNhesjmc424vkepJBtTasjbJZAALjC2sbfdcJRHjiuqPQ6mWrAQADAgADeQADOwQ.png)
+![Git 下载页面](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM9agABNhesjmc424vkepJBtTasjbJZAALjC2sbfdcJRHjiuqPQ6mWrAQADAgADeQADOwQ.png)
 
 根据你的系统版本选个合适的就行。
 
@@ -79,6 +79,6 @@ Windows 链接：<https://ollama.com/download/windows>
 
 以防万一，我就不问什么敏感问题了。
 
-![最终效果](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM-agABOGXuO3ZqxvuVx-OPZICZiyoDAALkC2sbfdcJRPUGJo0z7X4VAQADAgADeAADOwQ.png)
+![最终效果](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM-agABOGXuO3ZqxvuVx-OPZICZiyoDAALkC2sbfdcJRPUGJo0z7X4VAQADAgADeAADOwQ.png)
 
 没了，就这样。

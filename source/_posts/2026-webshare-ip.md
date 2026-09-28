@@ -45,6 +45,6 @@ tags:
 
 顺便给各位看看我的这个：
 
-![Webshare IP 示例](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAM_agABPhNFkLAAAXLw8kDPvgjBxoDXUwAC5gtrG33XCURVoAzLCm3j8QEAAwIAA3gAAzsE.png)
+![Webshare IP 示例](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAM_agABPhNFkLAAAXLw8kDPvgjBxoDXUwAC5gtrG33XCURVoAzLCm3j8QEAAwIAA3gAAzsE.png)
 
 不算好，只能说凑合用，一分钱一分货了属于是。
