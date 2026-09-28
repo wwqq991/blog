@@ -22,19 +22,19 @@ tags:
 
 登录 cloudflare 后，点击左侧的计算—电子邮件服务—电子邮件路由
 
-![电子邮件路由入口](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPRaiOZUBB70OsiIMUcKaWFxpKL_zAAAtcLaxsQFCBFpIXm_WdQpB0BAAMCAAN5AAM7BA.png)
+![电子邮件路由入口](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPRaiOZUBB70OsiIMUcKaWFxpKL_zAAAtcLaxsQFCBFpIXm_WdQpB0BAAMCAAN5AAM7BA.png)
 
 点击接入域名
 
-![接入域名](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPSaiOZpylQcEzu8g7RdTV2tcyBXlQAAtkLaxsQFCBFu_crUWbOh1UBAAMCAAN3AAM7BA.png)
+![接入域名](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPSaiOZpylQcEzu8g7RdTV2tcyBXlQAAtkLaxsQFCBFu_crUWbOh1UBAAMCAAN3AAM7BA.png)
 
 点击搜索区域，选择一个你的域名
 
-![选择域名](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPTaiOZ2FSdcDOa4_xYgUeKfge1gh4AAtsLaxsQFCBFUniq43Exq2kBAAMCAAN5AAM7BA.png)
+![选择域名](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPTaiOZ2FSdcDOa4_xYgUeKfge1gh4AAtsLaxsQFCBFUniq43Exq2kBAAMCAAN5AAM7BA.png)
 
 点击路由规则—点击右侧三个点
 
-![路由规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPUaiOaMVfMU6_EslUQvTv7jNH6bTYAAtwLaxsQFCBFcOl1kyXuOyEBAAMCAAN3AAM7BA.png)
+![路由规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPUaiOaMVfMU6_EslUQvTv7jNH6bTYAAtwLaxsQFCBFcOl1kyXuOyEBAAMCAAN3AAM7BA.png)
 
 操作选择发送到电子邮件，目标选择你的邮箱。以我的域名举例
 
@@ -46,11 +46,11 @@ tags:
 
 添加邮箱先点击目标地址
 
-![目标地址](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPWaiObOav2ZcbQzRtpz_2ad750RUsAAt4LaxsQFCBFtvfm30lZEnUBAAMCAAN4AAM7BA.png)
+![目标地址](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPWaiObOav2ZcbQzRtpz_2ad750RUsAAt4LaxsQFCBFtvfm30lZEnUBAAMCAAN4AAM7BA.png)
 
 再点击下方添加地址即可
 
-![添加地址](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPXaiOblBGzVuc4q-kgtEYzwVg7g-8AAt8LaxsQFCBFkUJdm_ITUygBAAMCAAN5AAM7BA.png)
+![添加地址](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPXaiOblBGzVuc4q-kgtEYzwVg7g-8AAt8LaxsQFCBFkUJdm_ITUygBAAMCAAN5AAM7BA.png)
 
 # 2. cloudmail
 

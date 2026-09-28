@@ -123,9 +123,9 @@ Kiro 能白给一个月 Pro，不过我的卡被拒了，就离谱，懒得弄�
 - 额度：100 额度
 - 模型：主流都有，无 claude
 
-![Bluesminds 1](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPYaiOhObvLH553oGGdJY5ags0jJ30AAuQLaxsQFCBFdXCI-koVjRcBAAMCAAN4AAM7BA.png)
+![Bluesminds 1](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPYaiOhObvLH553oGGdJY5ags0jJ30AAuQLaxsQFCBFdXCI-koVjRcBAAMCAAN4AAM7BA.png)
 
-![Bluesminds 2](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPZaiOhg1VpHicgXaLOR0OuSB1uzwIAAuULaxsQFCBFk1-dqI3gk2YBAAMCAAN5AAM7BA.png)
+![Bluesminds 2](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPZaiOhg1VpHicgXaLOR0OuSB1uzwIAAuULaxsQFCBFk1-dqI3gk2YBAAMCAAN5AAM7BA.png)
 
 vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，具体还没测试。不知道是临时调整还是以后都这样
 
@@ -141,7 +141,7 @@ vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，�
 
 实测 edu.kg 域名邮箱注册成功，同时支持 GitHub 和 gmail 注册，各位自行发挥吧
 
-![verdent](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPaaiOm7OsvAAHXQI_6e-4merKPBGKyAALnC2sbEBQgRYDMheIRuzEKAQADAgADdwADOwQ.png)
+![verdent](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPaaiOm7OsvAAHXQI_6e-4merKPBGKyAALnC2sbEBQgRYDMheIRuzEKAQADAgADdwADOwQ.png)
 
 没域名邮箱看这里：[免费域名配合 cloudflare 实现的域名邮箱](/2026/06/06/2026-domain-email-cloudflare/)
 
@@ -153,7 +153,7 @@ vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，�
 - 额度：注册给 2000，签到也是一千多，基本就是无限
 - 模型：
 
-![新疆幻城网安模型](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPbaiP2bGmSQCASHXv9YcbIHPjKUIIAAvALaxsQFCBFukZp8wNpjX0BAAMCAAN4AAM7BA.png)
+![新疆幻城网安模型](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPbaiP2bGmSQCASHXv9YcbIHPjKUIIAAvALaxsQFCBFukZp8wNpjX0BAAMCAAN4AAM7BA.png)
 
 目前 kimi k2.6 请求比较稳定，其他的都看运气
 
@@ -175,7 +175,7 @@ vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，�
 - 额度：动辄几千的额度
 - 模型：
 
-![肖恩模型](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPcaiP7uzxhVZGiKnUI2QsNo_3vv40AAvMLaxsQFCBFAAG12S2hRhTBAQADAgADeAADOwQ.png)
+![肖恩模型](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPcaiP7uzxhVZGiKnUI2QsNo_3vv40AAvMLaxsQFCBFAAG12S2hRhTBAQADAgADeAADOwQ.png)
 
 大概是感觉掺了不少水，随便试试看吧，走的还是邀请那一套，不过不邀请也能用就是
 
@@ -195,7 +195,7 @@ vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，�
 - 额度：注册 4 美元，签到 2 美元
 - 模型和价格：
 
-![转转模型](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPdaiP_TcUHHqCepx9-p1otP_K1BdoAAvQLaxsQFCBFos8H455EaUMBAAMCAAN3AAM7BA.png)
+![转转模型](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPdaiP_TcUHHqCepx9-p1otP_K1BdoAAvQLaxsQFCBFos8H455EaUMBAAMCAAN3AAM7BA.png)
 
 依旧不测试审核，反正 gpt 也不好破开
 
@@ -207,9 +207,9 @@ vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，�
 - 额度：注册 200，签到 8
 - 模型：溢价堪比津巴布韦，只建议用 Gemini 和 grok
 
-![哈基米模型1](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPeaiQBXa-OBD7x4_OrCKRjxsk8b44AAvULaxsQFCBFYWhd49NB1asBAAMCAAN3AAM7BA.png)
+![哈基米模型1](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPeaiQBXa-OBD7x4_OrCKRjxsk8b44AAvULaxsQFCBFYWhd49NB1asBAAMCAAN3AAM7BA.png)
 
-![哈基米模型2](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPfaiQBgra3bh3edFZFjNEAAWuiYOWLAAL2C2sbEBQgRQJ4eaITJvivAQADAgADdwADOwQ.png)
+![哈基米模型2](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPfaiQBgra3bh3edFZFjNEAAWuiYOWLAAL2C2sbEBQgRQJ4eaITJvivAQADAgADdwADOwQ.png)
 
 # 25. 橘子
 
@@ -258,4 +258,4 @@ vip 分组需联系管理员……不开 vip 渠道部分模型被限制了，�
 
 补充：可以用 70 次 opus4.6 或者 140 次 Gemini3.1pro，应该是没外审
 
-![api456 额度](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPqaiUjNLfnXkmwENdthvql9aLMHtEAAmMSaxsQFChFGLcqDfH1en0BAAMCAAN4AAM7BA.png)
+![api456 额度](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPqaiUjNLfnXkmwENdthvql9aLMHtEAAmMSaxsQFChFGLcqDfH1en0BAAMCAAN4AAM7BA.png)

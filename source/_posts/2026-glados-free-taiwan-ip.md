@@ -15,7 +15,7 @@ tags:
 
 # 1. 效果图
 
-![双ISP极度纯净家宽](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBKGpHLISzvVijz2a2Yn_55BVhUE-vAALEC2sbffNBRlK9SZPjXFgOAQADAgADeQADPAQ.png)
+![双ISP极度纯净家宽](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBKGpHLISzvVijz2a2Yn_55BVhUE-vAALEC2sbffNBRlK9SZPjXFgOAQADAgADeQADPAQ.png)
 
 双 ISP 极度纯净家宽。默认只有 100G 流量，但是大概率也够用。
 
@@ -25,7 +25,7 @@ tags:
 
 进来之后下滑，选择教育计划：
 
-![教育计划](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBKWpHLOYJH_43oG5oNwFD24y2xnT3AALFC2sbffNBRi1BHxEVvASJAQADAgADeQADPAQ.png)
+![教育计划](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBKWpHLOYJH_43oG5oNwFD24y2xnT3AALFC2sbffNBRi1BHxEVvASJAQADAgADeQADPAQ.png)
 
 注册是要邀请码的，可以用 [Devilstore/Glados-Railgun-checkin](https://github.com/Devilstore/Glados-Railgun-checkin) 里面的，也可以顺手配置下自动签到。
 
@@ -33,7 +33,7 @@ tags:
 
 选择右侧这个：
 
-![选择计划](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBKmpHLchzDY-JzRRqQL14Xs7yyEalAALGC2sbffNBRltVGJVreepQAQADAgADeQADPAQ.png)
+![选择计划](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBKmpHLchzDY-JzRRqQL14Xs7yyEalAALGC2sbffNBRltVGJVreepQAQADAgADeQADPAQ.png)
 
 然后输入你的教育邮箱接收邀请码。最高 360 天，我只拿到了 44 天，不过也还可以。
 
@@ -41,11 +41,11 @@ tags:
 
 支持 mihomo 核心，可以在 Clash Verge 和 Karing 里使用：
 
-![支持mihomo核心](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBK2pHL3ae9bQN0CLBxywT-yAzmhbtAALHC2sbffNBRixFX_vRM04VAQADAgADeAADPAQ.png)
+![支持mihomo核心](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBK2pHL3ae9bQN0CLBxywT-yAzmhbtAALHC2sbffNBRixFX_vRM04VAQADAgADeAADPAQ.png)
 
 # 5. 后续白嫖
 
-![签到兑换](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBLGpHNlWMPiHkLCaXnBRpYd4t8-LfAALRC2sbffNBRjY44QML25VdAQADAgADeQADPAQ.png)
+![签到兑换](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBLGpHNlWMPiHkLCaXnBRpYd4t8-LfAALRC2sbffNBRjY44QML25VdAQADAgADeQADPAQ.png)
 
 每天签到获得积分，再兑换会员时长。
 

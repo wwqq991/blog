@@ -188,33 +188,33 @@ T-Mobile 线路，100 分钟通话，100 条短信，100MB 流量。
 
 需要打开两个相同的窗口。有些浏览器报错，可以换浏览器试试。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPvai6ByH94y65nTYtXTiLqofy9BHAAAsILaxuZ4XFFfe9nQwURMEwBAAMCAAN3AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPvai6ByH94y65nTYtXTiLqofy9BHAAAsILaxuZ4XFFfe9nQwURMEwBAAMCAAN3AAM8BA.png)
 
 点击 pay as you go sim only。
 
 不登陆，往下划。选择左起第一个。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPwai6B8tD7HVqEHhWc6XcyoPx2-vMAAsMLaxuZ4XFF3zJ8EivHRgABAQADAgADdwADPAQ.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPwai6B8tD7HVqEHhWc6XcyoPx2-vMAAsMLaxuZ4XFF3zJ8EivHRgABAQADAgADdwADPAQ.png)
 
 点击选择计划。
 
 此时来到刚才打开的第二个窗口，刷新窗口。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPxai6CS-VAXgcTrkNT2Dj_ZPKQi_EAAsQLaxuZ4XFF_-IGyeEgXpwBAAMCAAN3AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPxai6CS-VAXgcTrkNT2Dj_ZPKQi_EAAsQLaxuZ4XFF_-IGyeEgXpwBAAMCAAN3AAM8BA.png)
 
 长这样。
 
 点击上方仅限 sim，按月支付 sim 卡。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPyai6CdpKRcGxwa77ixkT4kV57QqsAAsULaxuZ4XFFD4gpvNpeib8BAAMCAAN3AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPyai6CdpKRcGxwa77ixkT4kV57QqsAAsULaxuZ4XFFD4gpvNpeib8BAAMCAAN3AAM8BA.png)
 
 往下划，点击左起第一个。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAPzai6Co719Y0nRwS2vaGHo_j6acP8AAsYLaxuZ4XFFSMmEAyc5pxkBAAMCAAN3AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAPzai6Co719Y0nRwS2vaGHo_j6acP8AAsYLaxuZ4XFFSMmEAyc5pxkBAAMCAAN3AAM8BA.png)
 
 确认两个都在。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP0ai6C1RVWEzzmpeqgwMYVVU3n3D0AAscLaxuZ4XFFMPBE62VB6RcBAAMCAAN5AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP0ai6C1RVWEzzmpeqgwMYVVU3n3D0AAscLaxuZ4XFFMPBE62VB6RcBAAMCAAN5AAM8BA.png)
 
 回到第一个页面，刷新。
 
@@ -222,13 +222,13 @@ T-Mobile 线路，100 分钟通话，100 条短信，100MB 流量。
 
 再点击删除包裹 2，不撤销。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP1ai6DCJS5VJUpDESSSkrky8Vu-wQAAsgLaxuZ4XFFehyFVJyhdL4BAAMCAAN5AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP1ai6DCJS5VJUpDESSSkrky8Vu-wQAAsgLaxuZ4XFFehyFVJyhdL4BAAMCAAN5AAM8BA.png)
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP2ai6DWEzkp4gnb5uKgor5qoAMA3IAAskLaxuZ4XFFZfFRJMxd3n0BAAMCAAN5AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP2ai6DWEzkp4gnb5uKgor5qoAMA3IAAskLaxuZ4XFFZfFRJMxd3n0BAAMCAAN5AAM8BA.png)
 
 点击刷新。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP3ai6Dd2NgdM3gPZVhNKZhSM_YX5EAAsoLaxuZ4XFFIFwel8Z32W4BAAMCAAN5AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP3ai6Dd2NgdM3gPZVhNKZhSM_YX5EAAsoLaxuZ4XFFIFwel8Z32W4BAAMCAAN5AAM8BA.png)
 
 见到此页面则为成功。
 
@@ -236,7 +236,7 @@ T-Mobile 线路，100 分钟通话，100 条短信，100MB 流量。
 
 点击最下方继续。
 
-![](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP4ai6DnND81woxJfOoexYDwvvpBGsAAssLaxuZ4XFF88aGYwS0K5oBAAMCAAN4AAM8BA.png)
+![](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP4ai6DnND81woxJfOoexYDwvvpBGsAAssLaxuZ4XFF88aGYwS0K5oBAAMCAAN4AAM8BA.png)
 
 填写信息。
 

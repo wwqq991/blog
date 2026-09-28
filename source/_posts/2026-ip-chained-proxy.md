@@ -42,7 +42,7 @@ tags:
 
 售价：
 
-![cliproxy售价](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP5ajEWbYr72Y1t09fkUeUJNXEDd98AAhIMaxuaPIlFcgtR9zhrf8kBAAMCAAN5AAM8BA.png)
+![cliproxy售价](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP5ajEWbYr72Y1t09fkUeUJNXEDd98AAhIMaxuaPIlFcgtR9zhrf8kBAAMCAAN5AAM8BA.png)
 
 优点：兼顾了价格和质量，就是有限速
 
@@ -78,7 +78,7 @@ tags:
 
 购买建议：
 
-![webshare购买建议](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP6ajEZvrXOL8Ac0JOO-CuxtJksDugAAhQMaxuaPIlFmM71BrIXsq8BAAMCAAN3AAM8BA.png)
+![webshare购买建议](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP6ajEZvrXOL8Ac0JOO-CuxtJksDugAAhQMaxuaPIlFmM71BrIXsq8BAAMCAAN3AAM8BA.png)
 
 这样选才是8.4一年
 
@@ -88,7 +88,7 @@ tags:
 
 价格：
 
-![nexip价格](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBC2oxJnXDbBo_3g6LOf75BFIOqur0AAI1DGsbmjyJRUEqibfLAAHQNwEAAwIAA3kAAzwE.png)
+![nexip价格](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBC2oxJnXDbBo_3g6LOf75BFIOqur0AAI1DGsbmjyJRUEqibfLAAHQNwEAAwIAA3kAAzwE.png)
 
 连接：https://user.nexip.net/#/auth/register?ref=OZJ4ZL86
 
@@ -112,11 +112,11 @@ IP已经买完，无论你在什么地方买的，都会得到IP，端口，用�
 
 首先进入面板
 
-![进入面板](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP7ajEbDXIpRzvNTfmqVqxWHBKZU_kAAiMMaxuaPIlFyxEEYq3DXb4BAAMCAAN5AAM8BA.png)
+![进入面板](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP7ajEbDXIpRzvNTfmqVqxWHBKZU_kAAiMMaxuaPIlFyxEEYq3DXb4BAAMCAAN5AAM8BA.png)
 
 左边自下而上第四个就是出站，点击一下。
 
-![出站列表](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP8ajEbRzEX8Mz8Ei6G19881LH1yIYAAiQMaxuaPIlFA75wGVSN7l8BAAMCAAN3AAM8BA.png)
+![出站列表](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP8ajEbRzEX8Mz8Ei6G19881LH1yIYAAiQMaxuaPIlFA75wGVSN7l8BAAMCAAN3AAM8BA.png)
 
 点击添加出站，协议选择socks/http，此处以socks为例
 
@@ -126,7 +126,7 @@ IP已经买完，无论你在什么地方买的，都会得到IP，端口，用�
 
 （注意：webshare的IP有时候会有bug，明明用户名和密码没问题，但是就是显示用户名或者密码错误。此时去webshare后台主动修改用户名和密码即可，点击代理设置即可修改）
 
-![webshare修改密码](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP9ajEcSZaBB2Yxe5POxaNw1V_mASUAAigMaxuaPIlF93YOpktLVu8BAAMCAAN4AAM8BA.png)
+![webshare修改密码](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP9ajEcSZaBB2Yxe5POxaNw1V_mASUAAigMaxuaPIlF93YOpktLVu8BAAMCAAN4AAM8BA.png)
 
 保存后重启面板
 
@@ -134,7 +134,7 @@ IP已经买完，无论你在什么地方买的，都会得到IP，端口，用�
 
 只有出站是不够的，得告诉面板哪个入站走哪个出站才行
 
-![路由规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP-ajEccAABssTRY-YAAZfc6GbiLLzecQACKQxrG5o8iUU2VY4hVTuAtgEAAwIAA3gAAzwE.png)
+![路由规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP-ajEccAABssTRY-YAAZfc6GbiLLzecQACKQxrG5o8iUU2VY4hVTuAtgEAAwIAA3gAAzwE.png)
 
 点击路由规则
 
@@ -144,11 +144,11 @@ IP已经买完，无论你在什么地方买的，都会得到IP，端口，用�
 
 点击入站标签，选一个你想用来接纯净落地IP的入站节点
 
-![入站标签](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAP_ajEdKWkqZFwNtIdDrKyX6ZRyvBgAAisMaxuaPIlFyz2beoAO0qcBAAMCAAN4AAM8BA.png)
+![入站标签](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAP_ajEdKWkqZFwNtIdDrKyX6ZRyvBgAAisMaxuaPIlFyz2beoAO0qcBAAMCAAN4AAM8BA.png)
 
 再点击出站，选择你刚才新建的出站
 
-![选择出站](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBAAFqMR1CA1BQB2NTDech3zEGTy7figACLAxrG5o8iUXpRc859_iDwAEAAwIAA3gAAzwE.png)
+![选择出站](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBAAFqMR1CA1BQB2NTDech3zEGTy7figACLAxrG5o8iUXpRc859_iDwAEAAwIAA3gAAzwE.png)
 
 点击创建，保存并重启面板
 
@@ -170,35 +170,35 @@ IP已经买完，无论你在什么地方买的，都会得到IP，端口，用�
 
 点击加号
 
-![点击加号](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBAWoxHoeUPjO0r6dqiSqZt6kq-A5TAAItDGsbmjyJRVaPYQFkhBVpAQADAgADeAADPAQ.png)
+![点击加号](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBAWoxHoeUPjO0r6dqiSqZt6kq-A5TAAItDGsbmjyJRVaPYQFkhBVpAQADAgADeAADPAQ.png)
 
 导入你的机场订阅连接，确保可以使用
 
 点击配置项，新建socks
 
-![新建socks](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBAmoxHtEqLrzFN3Gb6YWCcQqvnTzXAAIuDGsbmjyJRdEfP0-73n_WAQADAgADeAADPAQ.png)
+![新建socks](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBAmoxHtEqLrzFN3Gb6YWCcQqvnTzXAAIuDGsbmjyJRdEfP0-73n_WAQADAgADeAADPAQ.png)
 
 输入地址，端口，用户名，密码。其他暂时不用动
 
 选中你刚添加的socks
 
-![选中socks](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBA2oxHx_n13QiatFp92aTNmbNxb87AAIvDGsbmjyJRYcb_9vjKFncAQADAgADeAADPAQ.png)
+![选中socks](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBA2oxHx_n13QiatFp92aTNmbNxb87AAIvDGsbmjyJRYcb_9vjKFncAQADAgADeAADPAQ.png)
 
 点击右边的铅笔图标，就能看到前置代理
 
-![前置代理](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBBGoxH0WYYB2SG8pqlUgzW8sWQPTYAAIwDGsbmjyJRWwxZc8x8SDpAQADAgADeAADPAQ.png)
+![前置代理](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBBGoxH0WYYB2SG8pqlUgzW8sWQPTYAAIwDGsbmjyJRWwxZc8x8SDpAQADAgADeAADPAQ.png)
 
 建议先测速你的机场节点，选一个合适的
 
 点击选择配置
 
-![选择配置](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBBWoxH4WBlaWaeWBiFnODYFkgrKuPAAIxDGsbmjyJRbg8NrVBQHM0AQADAgADeAADPAQ.png)
+![选择配置](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBBWoxH4WBlaWaeWBiFnODYFkgrKuPAAIxDGsbmjyJRbg8NrVBQHM0AQADAgADeAADPAQ.png)
 
 就能看到你在v2rayn里所有的订阅
 
 选择一个延迟速度都合适的，比如我选择香港节点。选中后点击确定，就操作成功了
 
-![操作成功](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBBmoxIAWutNuFqWnL9TI0WfLM0cUMAAIyDGsbmjyJRXXzJHEhxOZqAQADAgADeQADPAQ.png)
+![操作成功](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBBmoxIAWutNuFqWnL9TI0WfLM0cUMAAIyDGsbmjyJRXXzJHEhxOZqAQADAgADeQADPAQ.png)
 
 由于是到us，再加上要香港节点中转，所以延迟在所难免的上升了
 
@@ -208,7 +208,7 @@ IP已经买完，无论你在什么地方买的，都会得到IP，端口，用�
 
 先点击配置，前提是你已经添加好了机场订阅
 
-![点击配置](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBB2oxIVsyZYx9uQViOoowOOhV3gAB_wACMwxrG5o8iUXQiFuw60NsYwEAAwIAA3kAAzwE.png)
+![点击配置](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBB2oxIVsyZYx9uQViOoowOOhV3gAB_wACMwxrG5o8iUXQiFuw60NsYwEAAwIAA3kAAzwE.png)
 
 点击右上角加号
 
@@ -240,7 +240,7 @@ miya目前依旧支持通过miya的服务器进行中转
 
 适合那些好多个IP，想相互隔离，电商矩阵号之类的人群，自己用也没问题
 
-![指纹浏览器](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBCmoxJdEvzIp-wB9uwASVMoDf7F_uAAI0DGsbmjyJReiQrwaPyHudAQADAgADdwADPAQ.png)
+![指纹浏览器](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBCmoxJdEvzIp-wB9uwASVMoDf7F_uAAI0DGsbmjyJReiQrwaPyHudAQADAgADdwADPAQ.png)
 
 创建窗口选择各项参数，添加代理即可，我用的少，就不深入介绍了
 

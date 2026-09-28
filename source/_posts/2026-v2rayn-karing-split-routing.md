@@ -53,31 +53,31 @@ vps 自建节点的教程（基础版）：
 
 首先打开你的 v2rayN，导入订阅后一般是如下页面：
 
-![v2rayN主页面](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBFmo_zgTfzMA3kqHSKozly1cNdv7OAAK2DGsbExz4RSua88W0naz_AQADAgADeQADPAQ.png)
+![v2rayN主页面](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBFmo_zgTfzMA3kqHSKozly1cNdv7OAAK2DGsbExz4RSua88W0naz_AQADAgADeQADPAQ.png)
 
 点击上方的**设置 - 路由设置**：
 
-![设置-路由设置](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBF2o_zjRRAuLLZX6NNMTTLBHVjGOrAAK3DGsbExz4RaANS7dqkx-UAQADAgADeAADPAQ.png)
+![设置-路由设置](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBF2o_zjRRAuLLZX6NNMTTLBHVjGOrAAK3DGsbExz4RaANS7dqkx-UAQADAgADeAADPAQ.png)
 
 打开之后一般就长这样，最常用的就是绕过大陆这个规则：
 
-![绕过大陆规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBGGo_zkugrlNQk0IBlwUTvhwXaRl4AAK4DGsbExz4RU6zLfaH17PoAQADAgADeQADPAQ.png)
+![绕过大陆规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBGGo_zkugrlNQk0IBlwUTvhwXaRl4AAK4DGsbExz4RU6zLfaH17PoAQADAgADeQADPAQ.png)
 
 点击进入绕过大陆规则，可以看到我已经加入了很多的规则：
 
-![规则列表](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBGWo_zo1LKkHoH7boaPhCr95kI8TTAAK5DGsbExz4RZwYCKuPku2UAQADAgADeQADPAQ.png)
+![规则列表](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBGWo_zo1LKkHoH7boaPhCr95kI8TTAAK5DGsbExz4RZwYCKuPku2UAQADAgADeQADPAQ.png)
 
 点击上方的**添加规则**：
 
-![添加规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBGmo_zr7zh1otEdxzrCpmP2gshmPUAAK6DGsbExz4RaW2SmaoWxKhAQADAgADeAADPAQ.png)
+![添加规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBGmo_zr7zh1otEdxzrCpmP2gshmPUAAK6DGsbExz4RaW2SmaoWxKhAQADAgADeAADPAQ.png)
 
 比如我想让 Discord 和 PikPak 走香港的出口，就可以在 domain 处输入 `https://discord.com/`，或者在进程处输入 `PikPak.exe`、`Discord.exe`：
 
-![输入规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBG2o_zyjKlIGQvQyLQielOwd24q_3AAK7DGsbExz4RfR_LNkE9gABMgEAAwIAA3kAAzwE.png)
+![输入规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBG2o_zyjKlIGQvQyLQielOwd24q_3AAK7DGsbExz4RfR_LNkE9gABMgEAAwIAA3kAAzwE.png)
 
 输入好之后，点击**选择配置**：
 
-![选择配置](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBHGo_z926cbQ-nkhm_WOS8gRwYrkgAAK8DGsbExz4RfK1jowJ5nOpAQADAgADeAADPAQ.png)
+![选择配置](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBHGo_z926cbQ-nkhm_WOS8gRwYrkgAAK8DGsbExz4RfK1jowJ5nOpAQADAgADeAADPAQ.png)
 
 选择你想让 PikPak 走什么节点，比如我选的是香港。选好之后点击**确定 - 确定 - 关闭页面**，会提示操作成功。这时候我们去检测 IP 地址还是在美国（就是你常用的节点），但是访问 Discord 和 PikPak 的时候就会自动路由到你选择的香港节点。
 
@@ -105,13 +105,13 @@ AppStore 地址：
 
 打开之后一般是这个页面，也可能略有不同：
 
-![karing主页面](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBHWo_0emNBmjFo4ig0_SnY_wNUiV0AAK_DGsbExz4RWisuFFZC6csAQADAgADeAADPAQ.png)
+![karing主页面](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBHWo_0emNBmjFo4ig0_SnY_wNUiV0AAK_DGsbExz4RWisuFFZC6csAQADAgADeAADPAQ.png)
 
 可以点击左上角的铅笔图标来进行删减。手机端会额外有一个分应用代理的选项，最后会介绍，先介绍分流。
 
 点击**分流规则**：
 
-![分流规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBHmo_0oIr68T6XYc_KVl2o3jlKGjEAALADGsbExz4RWn-IlWwoVtJAQADAgADeAADPAQ.png)
+![分流规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBHmo_0oIr68T6XYc_KVl2o3jlKGjEAALADGsbExz4RWn-IlWwoVtJAQADAgADeAADPAQ.png)
 
 就可以看到现在的分流规则了，我已经根据使用习惯配置了一部分。
 
@@ -119,29 +119,29 @@ AppStore 地址：
 
 点击右上角的铅笔图标，再点击右上角的三个点：
 
-![三个点菜单](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBH2o_0vyK5rLq4XW36P0_GWLn9YExAALCDGsbExz4RYpR1p7_F1sSAQADAgADeAADPAQ.png)
+![三个点菜单](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBH2o_0vyK5rLq4XW36P0_GWLn9YExAALCDGsbExz4RYpR1p7_F1sSAQADAgADeAADPAQ.png)
 
 可以看到两个添加。先讲第二个，点击有三条横线的添加，这是软件内置的分流组：
 
-![内置分流组](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBIGo_01Uqd5k_AAHSNCEDmFMdN9FIGAACxAxrGxMc-EVyFeqNlsG-RQEAAwIAA3gAAzwE.png)
+![内置分流组](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBIGo_01Uqd5k_AAHSNCEDmFMdN9FIGAACxAxrGxMc-EVyFeqNlsG-RQEAAwIAA3gAAzwE.png)
 
 比如我们可以打开广告拦截这一项，选好了点击右上角的确定即可。
 
 不过这篇主要还是讲自定义的规则，所以再点击三个点，点击第一个添加，随便起个什么名字，比如 1：
 
-![新建规则](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBIWo_07zWVrEUijp3gITvKLYbCjdOAALFDGsbExz4RZI_r7vulRA5AQADAgADeAADPAQ.png)
+![新建规则](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBIWo_07zWVrEUijp3gITvKLYbCjdOAALFDGsbExz4RZI_r7vulRA5AQADAgADeAADPAQ.png)
 
 点击向右的箭头，就会来到这个页面：
 
-![规则详情](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBImo_0-No8_sF7NtbGv9FuMyBXP1OAALGDGsbExz4RaAGbrP4YC0DAQADAgADeAADPAQ.png)
+![规则详情](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBImo_0-No8_sF7NtbGv9FuMyBXP1OAALGDGsbExz4RaAGbrP4YC0DAQADAgADeAADPAQ.png)
 
 可以根据进程名称、进程路径、进程目录、域名、域名后缀、域名关键词来配置分流。还是用 PikPak 路由到香港为例：
 
-![PikPak分流](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBI2o_1FDN4SvamR1r5FNOA53n7AprAALIDGsbExz4RZhdFKBqdNeBAQADAgADeAADPAQ.png)
+![PikPak分流](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBI2o_1FDN4SvamR1r5FNOA53n7AprAALIDGsbExz4RZhdFKBqdNeBAQADAgADeAADPAQ.png)
 
 点击进程路径的右侧箭头，就会弹出文件资源管理器，找到 PikPak 的路径，比如我的是 `E:\PikPak\PikPak.exe`：
 
-![选择路径](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBJGo_1J3dnPJ83ZcdSoZhUoHSdflwAALJDGsbExz4RYHgIVSdOS-WAQADAgADeAADPAQ.png)
+![选择路径](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBJGo_1J3dnPJ83ZcdSoZhUoHSdflwAALJDGsbExz4RYHgIVSdOS-WAQADAgADeAADPAQ.png)
 
 点击右上角的对号保存，这样一个分流就配置好了。
 
@@ -155,15 +155,15 @@ AppStore 地址：
 
 扯远了，总之就是可以配置一个自定义自动选择。点击左上角的齿轮：
 
-![设置](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBJWo_1g7Gl1x5BVgu4KUbfEfpxrVoAALLDGsbExz4Rdon1y1hLTJtAQADAgADeAADPAQ.png)
+![设置](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBJWo_1g7Gl1x5BVgu4KUbfEfpxrVoAALLDGsbExz4Rdon1y1hLTJtAQADAgADeAADPAQ.png)
 
 下滑找到分流：
 
-![分流设置](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBJmo_1jHWCbtLAAF8FCC3MEHIlnuBgAACzAxrGxMc-EUOJh9ohHjl9QEAAwIAA3gAAzwE.png)
+![分流设置](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBJmo_1jHWCbtLAAF8FCC3MEHIlnuBgAACzAxrGxMc-EUOJh9ohHjl9QEAAwIAA3gAAzwE.png)
 
 点进去选择**自定义自动选择**，然后就可以新建一个自动选择了：
 
-![新建自动选择](https://image.xcfake150.asia/file/AgACAgEAAyEGAATgHtSGAAIBJ2o_1lEDA6J3ps33LtdQ4WWwBKg7AALNDGsbExz4ReJSyULg9A87AQADAgADeAADPAQ.png)
+![新建自动选择](https://image.xcfake150.com/file/AgACAgEAAyEGAATgHtSGAAIBJ2o_1lEDA6J3ps33LtdQ4WWwBKg7AALNDGsbExz4ReJSyULg9A87AQADAgADeAADPAQ.png)
 
 起个名字比如就叫 us 自动，点击右侧箭头会进入节点选择页面，选择你需要的节点。这样在使用 us 自动的时候，karing 就只会在你选中的节点里选择最优的。
 
