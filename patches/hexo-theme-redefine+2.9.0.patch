@@ -1,25 +1,30 @@
-diff --git a/node_modules/hexo-theme-redefine/layout/pages/post/toc.ejs b/node_modules/hexo-theme-redefine/layout/pages/post/toc.ejs
-index 0d0d9df..2e4de39 100755
---- a/node_modules/hexo-theme-redefine/layout/pages/post/toc.ejs
-+++ b/node_modules/hexo-theme-redefine/layout/pages/post/toc.ejs
-@@ -3,7 +3,7 @@
- 		<div class="toc-title"><%- __('toc') %></div>
- 		<div class="page-title"><%= page.title %></div>
- 		<%- toc(
--                page.content,
-+                page.encrypt ? page.origin : page.content,
-                 {
-                     class: 'nav',
-                     list_number: theme.articles.toc.number,
-diff --git a/node_modules/hexo-theme-redefine/scripts/filters/encrypt.js b/node_modules/hexo-theme-redefine/scripts/filters/encrypt.js
-index e4bcc20..36e3b07 100755
---- a/node_modules/hexo-theme-redefine/scripts/filters/encrypt.js
-+++ b/node_modules/hexo-theme-redefine/scripts/filters/encrypt.js
-@@ -125,7 +125,6 @@ hexo.extend.filter.register(
-     data.content += `<link href="${hexo.config.root}css/hbe.style.css" rel="stylesheet" type="text/css"><script data-swup-reload-script type="module" src="${hexo.config.root}js/plugins/hbe.js"></script>
- <script data-swup-reload-script type="module">
- import {initHBE} from "${hexo.config.root}js/plugins/hbe.js";
--  log.info(ensurePrefix("hexo-blog-encrypt: loaded."));
-     initHBE();
- </script>
- `;
+diff --git a/node_modules/hexo-theme-redefine/scripts/events/welcome.js b/node_modules/hexo-theme-redefine/scripts/events/welcome.js
+index 07875c3..f42c584 100644
+--- a/node_modules/hexo-theme-redefine/scripts/events/welcome.js
++++ b/node_modules/hexo-theme-redefine/scripts/events/welcome.js
+@@ -11,12 +11,13 @@ hexo.on("ready", async () => {
+ 
+   async function fetchRedefineInfo() {
+     return new Promise((resolve, reject) => {
+-      https
++      const req = https
+         .get(
+           `https://redefine-version.ohevan.com/api/v2/info`,
+           { timeout: timeout },
+           (response) => {
+             if (response.statusCode < 200 || response.statusCode > 299) {
++              response.resume();
+               logFailedInfo();
+               return reject(
+                 new Error(
+@@ -51,6 +52,10 @@ hexo.on("ready", async () => {
+             });
+           },
+         )
++        .on("timeout", () => {
++          req.destroy();
++          reject(new Error("Request timeout"));
++        })
+         .on("error", (error) => {
+           reject(error);
+         });
