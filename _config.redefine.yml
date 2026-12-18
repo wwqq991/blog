@@ -73,7 +73,7 @@ navbar:
       path: /tags/
       icon: fa-regular fa-tags
     导航站:
-      path: https://dh.xcfake150.asia/
+      path: https://dh.xcfake150.com/
       icon: fa-regular fa-compass
     联系我:
       path: mailto:xc-blog@xczsbz.33mail.com
@@ -103,7 +103,7 @@ home:
         path: /tags/
         icon: fa-regular fa-tags
       导航站:
-        path: https://dh.xcfake150.asia/
+        path: https://dh.xcfake150.com/
         icon: fa-regular fa-compass
       联系我:
         path: mailto:xc-blog@xczsbz.33mail.com
