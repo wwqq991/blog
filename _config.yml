@@ -12,7 +12,7 @@ language: zh-CN
 timezone: ''
 
 # URL
-url: https://blog.xcfake150.asia
+url: https://blog.xcfake150.com
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
